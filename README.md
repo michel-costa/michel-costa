@@ -128,4 +128,6 @@
 
 *"Continuous learning is the key to building better solutions."*
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=michel-costa&theme=0)](https://git-wrapped.com/profiles/michel-costa)
+
 </div>
